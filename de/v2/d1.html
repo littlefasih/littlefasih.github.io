@@ -1,0 +1,32 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Little Fasih · Hör-Diktat 1</title><style>
+@font-face{font-family:Baloo;src:url(../../fonts/baloo-bhaijaan-2-arabic-800-normal.woff2);font-weight:800;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Baloo;src:url(../../fonts/baloo-bhaijaan-2-arabic-600-normal.woff2);font-weight:600;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Baloo;src:url(../../fonts/baloo-bhaijaan-2-latin-800-normal.woff2);font-weight:800;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Naskh;src:url(../../fonts/noto-naskh-arabic-arabic-400-normal.woff2);font-weight:400}
+@font-face{font-family:Naskh;src:url(../../fonts/noto-naskh-arabic-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:Fredoka;src:url(../../fonts/fredoka-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Fredoka;src:url(../../fonts/fredoka-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Fredoka;src:url(../../fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0;background:#FFFBF3;font-family:Naskh;color:#173B57}
+.wrap{max-width:520px;margin:0 auto;padding-bottom:30px}
+.top{background:#14837F;color:#fff;text-align:center;padding:18px 0 12px;font-family:Baloo;font-weight:800;font-size:20px}
+.top small{display:block;font-family:Fredoka;font-weight:500;font-size:12px;letter-spacing:2px;opacity:.85}
+h1{font-family:Baloo;font-size:24px;text-align:center;margin:14px 10px 2px;direction:rtl}
+.sub{font-family:Fredoka;text-align:center;color:#555;font-size:14px;margin-bottom:6px}
+h2{font-family:Fredoka;font-size:16px;margin:18px 14px 8px;display:flex;justify-content:space-between;align-items:center}
+h2 span{font-family:Naskh;font-size:17px}
+.g{display:grid;gap:8px;margin:0 14px;direction:rtl}
+.g.s{grid-template-columns:repeat(4,1fr)}.g.w{grid-template-columns:repeat(3,1fr)}.g.r{grid-template-columns:repeat(3,1fr)}
+button{font-family:Naskh;border:0;border-radius:14px;cursor:pointer;color:#173B57;background:#fff;box-shadow:0 3px 0 rgba(0,0,0,.18);border:2px solid #173B57}
+.s button{font-size:30px;padding:6px 0 10px;line-height:1.6}
+.w button{padding:8px 4px 6px}.w svg{width:70px;height:70px}.w .a{font-size:26px;line-height:1.6}.w .d{font-family:Fredoka;font-size:12px;color:#555}
+.r button{font-size:24px;padding:4px 0 8px;line-height:1.6}.r .d{display:block;font-family:Fredoka;font-size:11px;color:#666;line-height:1.2}
+button.on{background:#FFE9B8}
+.nav{display:flex;justify-content:space-between;margin:22px 14px 0;font-family:Fredoka;font-weight:600}.nav a{color:#14837F;text-decoration:none}
+</style></head><body><div class="wrap"><div class="top">فصيح الصغير<small>LITTLE FASIH · BAND 2</small></div>
+<h1>إِمْلَاءٌ بِالصَّوْتِ ١</h1><div class="sub">Hör-Diktat 1 · Tippe auf eine Zahl, höre das Wort und schreibe es ins Heft!</div>
+<div class="g w" style="margin-top:16px"><button data-a="l1_w0"><div class="a">١</div><div class="d ans">كَتَبَ</div></button><button data-a="l2_w0"><div class="a">٢</div><div class="d ans">قَلَمْ</div></button><button data-a="l3_w0"><div class="a">٣</div><div class="d ans">عِنَبْ</div></button><button data-a="l4_w0"><div class="a">٤</div><div class="d ans">وَرَقْ</div></button><button data-a="l1_w1"><div class="a">٥</div><div class="d ans">فَتَحَ</div></button><button data-a="l3_w1"><div class="a">٦</div><div class="d ans">نَمِرْ</div></button></div>
+<div class="nav" style="justify-content:center"><a href="#" onclick="document.body.classList.toggle('show');return false">Lösung zeigen (für Eltern)</a></div></div>
+<style>.ans{visibility:hidden;font-family:Naskh !important;font-size:22px !important;color:#14837F !important}.show .ans{visibility:visible}.w .a{font-size:40px}</style>
+<script>var c=null;document.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){document.querySelectorAll('.on').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+if(c)c.pause();c=new Audio('../../audio/v2/'+b.dataset.a+'.mp3?v=1');c.onended=function(){b.classList.remove('on')};c.play()}});</script></body></html>
