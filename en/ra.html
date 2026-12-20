@@ -37,5 +37,5 @@ body{margin:0;background:#FFFBF3;font-family:Naskh}
 </div>
 <script>var cur=null;document.querySelectorAll('[data-a]').forEach(function(el){el.onclick=function(){
 document.querySelectorAll('.on').forEach(function(x){x.classList.remove('on')});el.classList.add('on');
-if(cur)cur.pause();cur=new Audio('../audio/'+el.dataset.a+'.mp3');cur.onended=function(){el.classList.remove('on')};
+if(cur)cur.pause();cur=new Audio('../audio/'+el.dataset.a+'.mp3?v=2');cur.onended=function(){el.classList.remove('on')};
 cur.play().catch(function(){setTimeout(function(){el.classList.remove('on')},300)});}});</script></body></html>
