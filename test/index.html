@@ -1,0 +1,24 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>اختبار الأصوات</title>
+<style>body{font-family:sans-serif;background:#FFFBF3;color:#173B57;margin:0;padding:16px;max-width:520px;margin:auto}h2{color:#14837F;margin:22px 0 8px}
+.r{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid #173B57;border-radius:14px;padding:10px 12px;margin:8px 0}
+.n{background:#F39C34;color:#fff;font-weight:700;border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;flex:none}
+.t{flex:1;font-size:20px}button{font-size:22px;border:0;background:#14837F;color:#fff;border-radius:10px;padding:6px 14px}</style></head><body>
+<h1 style="font-size:22px">اختبار: اختار الأحسن بكل حرف</h1>
+<h2>الألف (الجملة كاملة)</h2>
+<div class="r"><span class="n">1</span><span class="t">أَلِفْ. أَ. أُ. إِ. أَرْنَب.</span><button onclick="p(0)">▶</button></div>
+<div class="r"><span class="n">2</span><span class="t">أَلِفْ. ءَ. ءُ. ءِ. أَرْنَب.</span><button onclick="p(1)">▶</button></div>
+<div class="r"><span class="n">3</span><span class="t">أَلِفْ، أَ، أُ، إِ، أَرْنَب.</span><button onclick="p(2)">▶</button></div>
+<h2>الألف (الحركات لحالها)</h2>
+<div class="r"><span class="n">4</span><span class="t">أَ</span><button onclick="p(3)">▶</button></div>
+<div class="r"><span class="n">5</span><span class="t">أُ</span><button onclick="p(4)">▶</button></div>
+<div class="r"><span class="n">6</span><span class="t">إِ</span><button onclick="p(5)">▶</button></div>
+<h2>السين</h2>
+<div class="r"><span class="n">7</span><span class="t">سِين. سَ. سُ. سِ. سَمَكَة.</span><button onclick="p(6)">▶</button></div>
+<h2>الشين</h2>
+<div class="r"><span class="n">8</span><span class="t">شين. شَ. شُ. شِ. شَمْس.</span><button onclick="p(7)">▶</button></div>
+<div class="r"><span class="n">9</span><span class="t">شين، شَ، شُ، شِ، شَمْس.</span><button onclick="p(8)">▶</button></div>
+<div class="r"><span class="n">10</span><span class="t">شِ (لحالها)</span><button onclick="p(9)">▶</button></div>
+<h2>الواو</h2>
+<div class="r"><span class="n">11</span><span class="t">وَاوْ. وَ. وُ. وِ. وَرْدَة.</span><button onclick="p(10)">▶</button></div>
+<div class="r"><span class="n">12</span><span class="t">واو، وَ. وُ. وِ. وَرْدَة.</span><button onclick="p(11)">▶</button></div>
+<script>var a;function p(i){if(a)a.pause();a=new Audio('v'+i+'.mp3');a.play()}</script></body></html>
