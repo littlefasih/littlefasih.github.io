@@ -26,7 +26,7 @@ body{margin:0;background:#FFFBF3;font-family:Naskh}
 <div class="top">فصيح الصغير<small>LITTLE FASIH</small></div>
 <div class="big">ف</div><div class="nm">حرف الفاء</div>
 <div class="hint">اضغط على زر واستمع<small>Tap a button and listen!</small></div>
-<button class="main" data-a="fa_full"><span class="ic">🔊</span> فاء: فَ، فُ، فِ، فَرَاشَة 🦋</button>
+<button class="main" data-a="fa_full"><span class="ic">🔊</span> فاء · فَرَاشَة 🦋</button>
 <div class="row">
 <button class="b" style="background:#E86A5C" data-a="fa_a"><div class="l">فَ</div><div class="t">🔊 فتحة</div></button>
 <button class="b" style="background:#4D96FF" data-a="fa_u"><div class="l">فُ</div><div class="t">🔊 ضمة</div></button>
@@ -37,5 +37,5 @@ body{margin:0;background:#FFFBF3;font-family:Naskh}
 </div>
 <script>var cur=null;document.querySelectorAll('[data-a]').forEach(function(el){el.onclick=function(){
 document.querySelectorAll('.on').forEach(function(x){x.classList.remove('on')});el.classList.add('on');
-if(cur)cur.pause();cur=new Audio('../audio/'+el.dataset.a+'.mp3?v=2');cur.onended=function(){el.classList.remove('on')};
+if(cur)cur.pause();cur=new Audio('../audio/'+el.dataset.a+'.mp3?v=3');cur.onended=function(){el.classList.remove('on')};
 cur.play().catch(function(){setTimeout(function(){el.classList.remove('on')},300)});}});</script></body></html>
